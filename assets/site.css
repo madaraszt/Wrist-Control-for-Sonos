@@ -145,3 +145,8 @@ footer { border-top: 1px solid var(--line); background: #fff; }
 .steps li { padding: 0 0 1.3rem .4rem; }
 .steps li::before { content: none; }
 .steps li::marker { font-weight: 650; color: #25644a; }
+
+/* Legal pages share the existing policy layout. */
+.terms-date { margin-top: .65rem; color: var(--muted); font-size: .94rem; }
+.terms-page .policy-toc { max-height: calc(100vh - 3rem); overflow-y: auto; }
+@media(max-width: 820px) { .terms-page .policy-toc { max-height: none; } }
