@@ -30,7 +30,7 @@ English, German, French, Italian, Spanish, Dutch, Danish, Norwegian Bokmål, Swe
 
 Privacy policy text: `madaraszt/MySonosWatchOS`, branch `main`, tree `1d66c7d0d70ce19957c2c6aa1401ffe7b3e5b2ca`, retrieved 2026-12-19. The 13 `privacy_*` resources come from `app/src/main/res/values*/strings.xml`, rendered in the order of `LocalPrivacyPolicy` in `LocalScreens.kt`. Paragraph breaks are converted to HTML; policy wording is not rewritten. The developer and email come from the non-translatable default string resources. The monochrome smartwatch logo comes from `app/src/main/res/drawable/wrist_control_logo.xml`, converted to browser-compatible SVG without changing the path geometry. Navigation, landing-page layout and brief support instructions are added for the website. No private project documentation or unrelated source files are included.
 
-Before publishing, confirm that the app's policy still describes the released version and that the public contact details remain correct. If the app privacy resources change, update every corresponding website policy and check the links again. No Play Store purchase link is included until there is a real listing URL.
+Before publishing, confirm that the app's policy still describes the released version and that the public contact details remain correct. If the app privacy resources change, update every corresponding website policy and check the links again. Verify that the [Google Play listing](https://play.google.com/store/apps/details?id=com.wearapps.sonoswatch) is accessible before publishing.
 
 ## Local preview
 
